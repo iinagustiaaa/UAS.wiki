@@ -187,3 +187,12 @@ Dan data yang bernama Bagas Priambudi sudah masuk kedalam list daftar buku.
 
 # Cara Push ke Github
 
+git init
+git status
+git commit –m “crud-buku-tamu”
+git remote add origin https://github.com/iinagustiaaa/UAS.git
+git push –u origin master
+
+![01](https://user-images.githubusercontent.com/62319228/88536307-d397b380-d035-11ea-8f3e-2b95927b39e2.png)
+
+![02](https://user-images.githubusercontent.com/62319228/88536323-d692a400-d035-11ea-9a49-04e819ab5e4b.png)
